@@ -1,11 +1,6 @@
 Tagging submissions
 ====================
 
-Tags are classified in tag categories.
+Tags are classified in tag categories by subject area. Tag categories (i.e. subject areas) are managed by Editors only.
 
-Tag categories are managed by Editors only.
-
-New tags can be created by all users, and edited by Editors.
-
-Tag assignments can be made by all users. They are per-user, so each
-user can have a different tag assignment for an entry.
+New tags can be created by all users, and edited by Editors. Tag assignments can be made by all *registered* users.
