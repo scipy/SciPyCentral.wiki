@@ -4,7 +4,7 @@ The user is only required to specify their ``username`` and ``email`` address. A
 
 * ``username``: any username. We don't want to deal with first name/last name issues that are different across countries.
 * ``email``: user's email address. ``unique`` in database
-* ``validated``: email address, i.e. user's identity has been verified by a challenge/response email
+* ``is_validated``: email address, i.e. user's identity has been verified by a challenge/response email
 * ``is_active``: Django field: set to False to disable user, rather then deleting all their info. This is to keep their previous contributions from disappearing. We can also completely delete user and all their contributions.
 * ``affiliation``: company, university, personal, *etc*
 * ``country``: where the user is based
