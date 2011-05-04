@@ -22,4 +22,5 @@ The user is only required to specify their ``username`` and ``email`` address. A
 * ``contactable_via_site``: user allows being contacted via website by other registered users (default=``True``)
 * ``allow_user_to_email``: allow/disallow user to send emails via the site (default=``True``); used to stop abusive users
 
+
 * ForeignKeys pointing back to this model: [[Models: History]]
