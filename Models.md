@@ -10,6 +10,7 @@ The user is only required to specify their ``username`` and ``email`` address. A
 * ``is_active``: Django field: set to False to disable user, rather then deleting all their info. This is to keep their previous contributions from disappearing. We can also completely delete user and all their contributions.
 * ``affiliation``: company, university, personal, *etc*
 * ``country``: where the user is based
+* ``profile``: a one-line profile about yourself
 * ``picture``: user uploaded image, or obtained via `http://en.gravatar.com/site/implement/images/python/ Gravatar`_
 * ``URI``: a user-provided URL to their own site or affiliated company
 * ``n_views``: number of times the user's profile has been viewed
