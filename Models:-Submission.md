@@ -3,7 +3,7 @@ Syntax: ``field``: description. *Help text shown on website*
 * ``title``: user-provided submission title. *Provide a title for your submission*.
 * ``slug``: auto-created slug field [*unique field*]
 * ``submission_type``: see [[Submission types]] for more details. *Your submission should be one of these types*
-* ``author``: a ``ManyToMany`` field of authors, defined by [[Models: Person]]
+* ``authors``: a ``ManyToMany`` field of authors, with each author defined in [[Models: Person]]
 * ``license``: a choice field. See [[Licensing]] for more details
 * ``summary``: a short summary [150 chars] describing the submission. *Explain what the submission does. Users initially see this summary to decide if they want to view more information about your submission*.
 * ``description``: a user-provided description of the submission [10000 character limit]. *Please explain your submission in more depth. Let the community know what your LINK/CODE does, how it solves the problem,  and/or how it works.*
