@@ -6,7 +6,8 @@ Syntax: ``field``: description. *Help text shown on website*
 * ``author``: a ``ManyToMany`` field of authors, defined by [[Models: Person]]
 * ``license``: a choice field. See [[Licensing]] for more details
 * ``summary``: a short summary [150 chars] describing the submission. *Explain what the submission does. Users initially see this summary to decide if they want to view more information about your submission*.
-* ``description``: a user-provided description of the submission [10000 character limit]. *Please explain your submission in more depth. Let the community know what your LINK/CODE does, how it solves the problem,  and/or how it works.
+* ``description``: a user-provided description of the submission [10000 character limit]. *Please explain your submission in more depth. Let the community know what your LINK/CODE does, how it solves the problem,  and/or how it works.*
+* ``description_html``: HTML version of the ``description`` which uses reStructuredText
 * ``screenshot``: user uploaded image. *Provide, if possible, a screenshot of what your code might produce as output. E.g a histogram, image, etc*
 * ``n_downloads``: for code snippets and packages
 * ``n_views``: number of full-page views of this submission
