@@ -6,7 +6,6 @@ Right now this is unordered list of links to other wiki pages. I'm sure this wil
 
     * User details: [[Models: Person]]
     * Code/link submissions: [[Models: Submission]]
-    * Subject areas: [[Models: SubjectArea]]
     * Tags: [[Models: Tag]]
     * History [[Models: CodeHistory]]
 
