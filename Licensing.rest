@@ -1,0 +1,8 @@
+Only 2 licenses will be accepted for code snippets and code modules:
+
+*    `New BSD license <http://en.wikipedia.org/wiki/BSD_licenses#3-clause_license_.28.22New_BSD_License.22_or_.22Modified_BSD_License.22.29>`_
+*    `CC0 <http://creativecommons.org/choose/zero/>`_
+
+Pointers to code hosted on other sites will be for whatever license that code uses.
+
+The reason for the simple choices will be outlined more clearly later on, however the discussion on the SciPy-User mailing list of 30 and 31 October 2010 is helpful. 
