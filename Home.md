@@ -4,10 +4,11 @@ Right now this is unordered list of links to other wiki pages. I'm sure this wil
 * [[Submission types]]
 * Django models:
 
-    * User details: [[Models: Person]]
-    * Code/link submissions: [[Models: Submission]]
-    * Tags: [[Models: Tag]]
-    * History [[Models: CodeHistory]]
+    * User details: [[Models: Person]] for registered site users
+    * Code/link submissions: [[Models: Submission]] for each submission to the site
+    * Tags: [[Models: Tag]] for the submissions
+    * History [[Models: CodeHistory]] related to the history of the code
+    * Thumbs [[Models: Thumbs]] for voting submissions up or down (even by anonymous users)
 
 * [[Commenting on code]]
 * [[Features]]
