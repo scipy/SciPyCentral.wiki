@@ -1,10 +1,10 @@
 Tracks thumbs up or down history of a submission. 
 
-* ``submission``: the ``ForeignKey`` to the submission which is being modified
-* ``person``: a ``ForeignKey`` to the person (usually the original author of the submission) making a change (if logged in)
-* ``datetime``: when the change must submitted to the site
-* ``IP_address``: the originating IP address; only tracked for unauthenticated users (to prevent abuse)
-* ``user_agent``: browser user agent requesting the change; only tracked for unauthenticated users (to prevent abuse)
+* ``submission``: a ``ForeignKey`` to the submission that's being modified
+* ``person``: a ``ForeignKey`` to the person making the vote change (if logged in, else it is None)
+* ``datetime``: when the vote occurred submitted to the site
+* ``IP_address``: the originating IP address; only tracked for unauthenticated users to prevent abuse
+* ``user_agent``: browser user agent requesting the change; only tracked for unauthenticated users to prevent abuse
 * ``action``: a ``Boolean`` field where ``True`` implies "thumbs up" and ``False`` is a thumbs down
 
-We prevent abuse from anonymous users by only allowing 3 votes per 24 hour period. Further votes will just silently fail.
+We prevent abuse from anonymous users by only allowing ``n`` votes per 24 hour period from each IP number and user agent. Further votes will just silently fail. Registered users may vote ``nn`` times per 24 hour period. If we include a reputation system later, then perhaps the number of thumbs up/down is a function of your reputation.
