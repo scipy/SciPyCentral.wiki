@@ -31,7 +31,13 @@ There are 3 types of submissions to the site:
     but should consider submitting change requests to the original submitter
     first.
 
-3.  **References to other scientific software and publications**: for example, linking to PyPi, GitHub, Google Code, or a private home page elsewhere. We also encourage links to journal publications, or other scholarly work that uses scientific programming tools in Python.
+3.  **References**: are of 3 types (though we don't distinguish these in the backend database)
+
+    * *Other scientific software*: for example, linking to PyPi, GitHub, Google Code, or a private home page elsewhere. 
+    * *Publications*: We also encourage links to journal publications, or other scholarly work that uses scientific programming tools in Python.
+    * *Documentation*: links to the official SciPy and NumPy documentation, that already includes the code snippet. No need to reproduce that in SciPy Central.
+
+    The common denominator of these 3 types is a title, URL and description.
 
     These entries are for people searching for existing packages and code,
     so that users can find them, but the original code developer need not
@@ -39,3 +45,4 @@ There are 3 types of submissions to the site:
     to make searching useful for end users.
 
     We will try to automatically populate this part of the website in the future.
+
