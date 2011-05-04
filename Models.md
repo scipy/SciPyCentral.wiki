@@ -1,4 +1,6 @@
-## Person (user account)
+*These are the Django models that will be used by the SciPy Central site*
+
+**Person (user account)**
 
 The user is only required to specify their ``username`` and ``email`` address. All other information is automatically captured or optional, with reasonable defaults. We will subclass Django's ``django.contrib.auth`` class for user authentication, which handles passwords in a properly salted and encrypted manner.
 
@@ -21,7 +23,7 @@ The user is only required to specify their ``username`` and ``email`` address. A
 * ``contactable_via_site``: user allows being contacted via website by other registered users (default=``True``)
 * ``allow_user_to_email``: allow/disallow user to send emails via the site (default=``True``); used to stop abusive users
 
-## Submission
+**Submission**
 
 * ``title``: user-provided submission title
 * ``slug``: auto-created slug field [**unique**]
@@ -32,4 +34,6 @@ The user is only required to specify their ``username`` and ``email`` address. A
 * ``screenshot``: user uploaded image
 * ``n_downloads``: for code snippets and packages
 * ``n_views``: number of full-page views of this submission
-* ``
+* ``n_revisions``: number of revisions to submission
+* ``cloned_from``: a ``ForeignKey`` to a ``Submission`` instance, by default this is ``None``
+* ``history``: keep track of the date-time, update message and user that made changes to the submission
