@@ -7,4 +7,4 @@ Subject areas are the highest level of categorization, while [[Models: Tag]] ins
 * ``area``: subject area (preferably in Title Case, a couple of words)
 * ``description``: a longer description of the area (not sure if we will use this, but it could be useful)
 * ``picture``: we can should use icons next to the subject area label
-
+* ``tags``: a ``ManyToMany`` field, pointing to the various [[Models: Tag]] instances
