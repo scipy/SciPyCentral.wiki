@@ -14,4 +14,3 @@ Right now this is unordered list of links to other wiki pages. I'm sure this wil
 * [[Features]]
 * [[Licensing]]
 * [[Ratings and reputation]]
-* [[Tagging]]
