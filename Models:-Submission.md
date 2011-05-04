@@ -1,7 +1,5 @@
 Syntax: ``field``: description. *Help text shown on website*
 
-## Submission
-
 * ``title``: user-provided submission title. *Provide a title for your submission*.
 * ``slug``: auto-created slug field [*unique field*]
 * ``submission_type``: see [[Submission types]] for more details. *Your submission should be one of these types*
