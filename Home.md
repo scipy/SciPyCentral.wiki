@@ -5,7 +5,9 @@ Right now this is unordered list of links to other wiki pages. I'm sure this wil
 * Django models:
 
     * User details: [[Models: Person]]
-    * Code/link submission: [[Models: Submission]]
+    * Code/link submissions: [[Models: Submission]]
+    * Subject areas: [[Models: SubjectArea]]
+    * Tags: [[Models: Tag]]
 
 * [[Commenting on code]]
 * [[Features]]
