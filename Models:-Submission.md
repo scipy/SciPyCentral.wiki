@@ -5,7 +5,7 @@ Syntax: ``field``: description. *Help text shown on website*
 * ``title``: user-provided submission title. *Provide a title for your submission*.
 * ``slug``: auto-created slug field [*unique field*]
 * ``submission_type``: see [[Submission types]] for more details. *Your submission should be one of these types*
-* ``author``: a ``ForeignKey`` to a ``Person`` instance
+* ``author``: a ``ManyToMany`` field of authors, defined by [[Models: Person]]
 * ``license``: a choice field. See [[Licensing]] for more details
 * ``summary``: a short summary [150 chars] describing the submission. *Explain what the submission does. Users initially see this summary to decide if they want to view more information about your submission*.
 * ``description``: a user-provided description of the submission [10000 character limit]. *Please explain your submission in more depth. Let the community know what your <<LINK/CODE>> does, how it solves the problem,  and/or how it works.
@@ -15,9 +15,9 @@ Syntax: ``field``: description. *Help text shown on website*
 * ``n_revisions``: number of revisions to submission
 * ``cloned_from``: a ``ForeignKey`` to a ``Submission`` instance, by default this is ``None``
 * ``inspired_by``: a comma-separated list of previous submissions
+* ``tags``: a ``ManyToMany`` field of tags, defined by [[Models: Tags]]
+* ``subject_areas``: a ``ManyToMany`` field of subject areas, defined by [[Models: Subjects]]
 
 ### ForeignKeys pointing back to this model
 
 * [[Models: History]]
-* [[Models: Tags]]
-* [[Models: Subjects]]
