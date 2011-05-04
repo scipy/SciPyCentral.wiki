@@ -31,13 +31,11 @@ There are 3 types of submissions to the site:
     but should consider submitting change requests to the original submitter
     first.
 
-3.  **References to software available elsewhere**: for example, linking to
-    PyPi, GitHub, Google Code, or a private home page elsewhere.
+3.  **References to other scientific software and publications**: for example, linking to PyPi, GitHub, Google Code, or a private home page elsewhere. We also encourage links to journal publications, or other scholarly work that uses scientific programming tools in Python.
 
     These entries are for people searching for existing packages and code,
     so that users can find them, but the original code developer need not
     submit them here. We rely on the submitter's description and tagging
     to make searching useful for end users.
 
-    We will try to automatically populate this part of the
-    website in the future.
+    We will try to automatically populate this part of the website in the future.
