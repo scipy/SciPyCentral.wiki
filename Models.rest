@@ -10,10 +10,14 @@ The user is only required to specify their ``username`` and ``email`` address. A
 * ``affiliation``: company, university, personal, *etc*
 * ``country``: where the user is based
 * ``picture``: user uploaded image, or obtained via http://en.gravatar.com/site/implement/images/python/
+* ``URI``: a user-provided URL to their own site or affiliated company
 * ``n_views``: number of times the user's profile has been viewed
 * ``interests``: a list of tags/subject areas that describes the user's interests
-* ``last_login ``: datetime of last sign in
-* ``date_joined ``: datetime of account creation
+* ``last_login``: datetime of last sign in
+* ``date_joined``: datetime of account creation
 * ``openid_uri``: user's optional OpenID URI
 * ``is_superuser``: Django field: user has all permissions
-* ``is_staff``: user can access the backend admin site
+* ``is_staff``: Django field: user can access the backend admin site
+* ``ranking``: an integer ranking (ala StackOverflow)
+* ``contactable_via_site``: user allows being contacted via website by other registered users
+* ``allow_user_to_email``: allow/disallow user to send emails via the site (default=``True``); used to stop abusive users
