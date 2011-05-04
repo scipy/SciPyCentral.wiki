@@ -1,9 +1,9 @@
-Tags are classified in tag categories by subject area. Tag categories (i.e. subject areas) are managed by Editors only.
+Tagging is a way of categorizing information.
 
-New tags can be created by all users, and edited by Editors. Tag assignments can be made by all *registered* users.
+They are created at 2 levels: a *subject area* at the higher level, and the *tag* at the lower level. Both types are set by the initial submitter, but can be adjusted by any *registered* users later on. Tags may be edited by Editors. 
 
-Main categories (subject areas)
--------------------------------
+Suggested subject areas
+-----------------------
 
 * Algorithms
 * Automotive
@@ -12,6 +12,7 @@ Main categories (subject areas)
 * Communications
 * Control Systems
 * Data Acquisition
+* Documentation
 * Earth Sciences
 * Financial Services
 * Games
@@ -22,9 +23,8 @@ Main categories (subject areas)
 * Publications
 * Simulation
 * Statistics and Probability
-
+* Visualization
 
 Code possibilities
 ------------------
-
 https://github.com/alex/django-taggit/#readme
