@@ -27,8 +27,8 @@ The user is only required to specify their ``username`` and ``email`` address. A
 **Submission**
 
 * ``title``: user-provided submission title
-* ``slug``: auto-created slug field [**unique**]
-* ``submission_type``
+* ``slug``: auto-created slug field [*unique field*]
+* ``submission_type``: see [[Submission types]] for more details
 * ``author``: a ``ForeignKey`` to a ``Person`` instance
 * ``license``: a choice field. See [[Licensing]] for more details.
 * ``description``: a user-provided description of the submission
