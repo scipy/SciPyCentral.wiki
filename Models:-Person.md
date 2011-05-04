@@ -18,7 +18,7 @@ The user is only required to specify their ``username`` and ``email`` address. A
 * ``openid_uri``: user's optional OpenID URI
 * ``is_superuser``: Django field: user has all permissions (default=``False``)
 * ``is_staff``: Django field: user can access the backend admin site (default=``False``)
-* ``ranking``: an integer ranking (ala StackOverflow)
+* ``reputation``: an integer ranking (in the spirit of StackOverflow)
 * ``contactable_via_site``: user allows being contacted via website by other registered users (default=``True``)
 * ``allow_user_to_email``: allow/disallow user to send emails via the site (default=``True``); used to stop abusive users
 
