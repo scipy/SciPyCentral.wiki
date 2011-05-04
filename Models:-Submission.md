@@ -16,7 +16,7 @@ Syntax: ``field``: description. *Help text shown on website*
 * ``cloned_from``: a ``ForeignKey`` to a ``Submission`` instance, by default this is ``None``
 * ``inspired_by``: a comma-separated list of previous submissions
 * ``tags``: a ``ManyToMany`` field of tags, defined by [[Models: Tags]]
-* ``subject_areas``: a ``ManyToMany`` field of subject areas, defined by [[Models: Subjects]]
+* ``subject_areas``: a ``ManyToMany`` field of subject areas, defined by [[Models: SubjectArea]]
 
 ### ForeignKeys pointing back to this model
 
