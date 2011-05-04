@@ -1,0 +1,16 @@
+**Submission**
+
+* ``title``: user-provided submission title. *Provide a title for your submission*.
+* ``slug``: auto-created slug field [*unique field*]
+* ``submission_type``: see [[Submission types]] for more details. *Your submission should be one of these types*
+* ``author``: a ``ForeignKey`` to a ``Person`` instance
+* ``license``: a choice field. See [[Licensing]] for more details
+* ``summary``: a short summary [150 chars] describing the submission. *Explain what the submission does. Users initially see this summary to decide if they want to view more information about your submission*.
+* ``description``: a user-provided description of the submission [10000 character limit]. *Please explain your submission in more depth. Let the community know what your <<LINK/CODE>> does, how it solves the problem,  and/or how it works.
+* ``screenshot``: user uploaded image. *Provide, if possible, a screenshot of what your code might produce as output. E.g a histogram, image, etc*
+* ``n_downloads``: for code snippets and packages
+* ``n_views``: number of full-page views of this submission
+* ``n_revisions``: number of revisions to submission
+* ``cloned_from``: a ``ForeignKey`` to a ``Submission`` instance, by default this is ``None``
+* ``inspired_by``: a comma-separated list of previous submissions
+* ``history``: keep track of the date-time, update message and user that made changes to the submission
