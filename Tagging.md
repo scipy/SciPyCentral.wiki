@@ -2,8 +2,7 @@ Tagging is a way of categorizing information.
 
 They are created at 2 levels: a *subject area* at the higher level, and the *tag* at the lower level. Both types are set by the initial submitter, but can be adjusted by any *registered* users later on. Tags may be edited by Editors. 
 
-Suggested subject areas
------------------------
+## Suggested subject areas
 
 * Algorithms
 * Automotive
@@ -25,6 +24,6 @@ Suggested subject areas
 * Statistics and Probability
 * Visualization
 
-Code possibilities
-------------------
+## Code possibilities
+
 https://github.com/alex/django-taggit/#readme
