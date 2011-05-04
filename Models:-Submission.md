@@ -1,4 +1,4 @@
-**Submission**
+## Submission
 
 * ``title``: user-provided submission title. *Provide a title for your submission*.
 * ``slug``: auto-created slug field [*unique field*]
