@@ -1,5 +1,5 @@
 *	Code submission fall in 3 major categories: snippets, packages
-or external links. See more description in the section on [[submission types]]
+or external links. See more description in the section on [[submission types]].
 
 *	Submissions may be tagged by the original author with up to 4 tags. The
 community can add/modify the tagging so that up to 6 tags can be associated
