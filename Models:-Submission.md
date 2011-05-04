@@ -13,4 +13,7 @@
 * ``n_revisions``: number of revisions to submission
 * ``cloned_from``: a ``ForeignKey`` to a ``Submission`` instance, by default this is ``None``
 * ``inspired_by``: a comma-separated list of previous submissions
-* ``history``: keep track of the date-time, update message and user that made changes to the submission
+
+### ForeignKeys pointing back to this model
+
+* [[Models: History]]
