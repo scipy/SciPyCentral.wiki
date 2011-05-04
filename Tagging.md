@@ -5,23 +5,23 @@ New tags can be created by all users, and edited by Editors. Tag assignments can
 Main categories (subject areas)
 -------------------------------
 
-Algorithms
-Automotive
-Biotech and Pharmaceutical
-Chemistry
-Communications
-Control Systems
-Data Acquisition
-Earth Sciences
-Financial Services
-Games
-Graphic User Interface (GUI)
-Image and Video Processing
-Modeling
-Physics
-Publications
-Simulation
-Statistics and Probability
+* Algorithms
+* Automotive
+* Biotech and Pharmaceutical
+* Chemistry
+* Communications
+* Control Systems
+* Data Acquisition
+* Earth Sciences
+* Financial Services
+* Games
+* Graphic User Interface (GUI)
+* Image and Video Processing
+* Modeling
+* Physics
+* Publications
+* Simulation
+* Statistics and Probability
 
 
 Code possibilities
