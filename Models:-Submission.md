@@ -1,3 +1,5 @@
+Syntax: ``field``: description. *Help text shown on website*
+
 ## Submission
 
 * ``title``: user-provided submission title. *Provide a title for your submission*.
@@ -17,3 +19,5 @@
 ### ForeignKeys pointing back to this model
 
 * [[Models: History]]
+* [[Models: Tags]]
+* [[Models: Subjects]]
