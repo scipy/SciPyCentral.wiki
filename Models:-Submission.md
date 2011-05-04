@@ -18,4 +18,5 @@ Syntax: ``field``: description. *Help text shown on website*
 
 ### ForeignKeys pointing back to this model
 
-* [[Models: History]]
+* [[Models: CodeHistory]]
+* [[Models: Thumbs]]
