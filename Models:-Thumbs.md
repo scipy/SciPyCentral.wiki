@@ -1,7 +1,7 @@
 Tracks thumbs up or down history of a submission. 
 
 * ``submission``: a ``ForeignKey`` to the submission that's being modified
-* ``person``: a ``ForeignKey`` to the person making the vote change (if logged in, else it is None)
+* ``person``: a ``ForeignKey`` to the [[Models: Person]] making the vote change (if logged in, else it is None)
 * ``datetime``: when the vote occurred submitted to the site
 * ``IP_address``: the originating IP address; only tracked for unauthenticated users to prevent abuse
 * ``user_agent``: browser user agent requesting the change; only tracked for unauthenticated users to prevent abuse
