@@ -9,7 +9,7 @@ The user is only required to specify their ``username`` and ``email`` address. A
 * ``affiliation``: company, university, personal, *etc*
 * ``country``: where the user is based
 * ``profile``: a one-line profile about yourself
-* ``picture``: user uploaded image, or obtained via [Gravatar](http://en.gravatar.com/site/implement/images/python/)
+* ``avatar``: user uploaded image, or obtained via [Gravatar](http://en.gravatar.com/site/implement/images/python/)
 * ``URI``: a user-provided URL to their own site or affiliated company
 * ``n_views``: number of times the user's profile has been viewed
 * ``interests``: a list of tags/subject areas that describes the user's interests
