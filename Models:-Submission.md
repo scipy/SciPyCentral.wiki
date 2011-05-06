@@ -15,7 +15,7 @@ Syntax: ``field``: description. *Help text shown on website*
 * ``cloned_from``: a ``ForeignKey`` to a ``Submission`` instance, by default this is ``None``
 * ``inspired_by``: a comma-separated list of previous submissions
 * ``tags``: a ``ManyToMany`` field of tags, defined by [[Models: Tag]]
-* ``uri``: a URI for link-type submissions
+* ``item_url``: a URI for link-type submissions
 
 ### ForeignKeys pointing back to this model
 
