@@ -16,6 +16,7 @@ Syntax: ``field``: description. *Help text shown on website*
 * ``inspired_by``: a comma-separated list of previous submissions
 * ``tags``: a ``ManyToMany`` field of tags, defined by [[Models: Tag]]
 * ``item_url``: a URI for link-type submissions
+* ``hash``: the git hash for the code files, or snippet. For URLS: the md5 hash
 
 ### ForeignKeys pointing back to this model
 
