@@ -44,5 +44,5 @@ There are 3 types of submissions to the site:
     submit them here. We rely on the submitter's description and tagging
     to make searching useful for end users.
 
-    We will try to automatically populate this part of the website in the future.
+    We will try to automatically populate this part of the website in the future..
 
