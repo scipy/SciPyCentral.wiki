@@ -5,6 +5,6 @@ Tracks thumbs up or down history of a submission.
 * ``datetime``: when the vote occurred submitted to the site
 * ``IP_address``: the originating IP address; only tracked for unauthenticated users to prevent abuse
 * ``user_agent``: browser user agent requesting the change; only tracked for unauthenticated users to prevent abuse
-* ``action``: a ``Boolean`` field where ``True`` implies "thumbs up" and ``False`` is a thumbs down
+* ``vote``: a ``Boolean`` field where ``True`` implies "thumbs up" and ``False`` is a thumbs down
 
 We prevent abuse from anonymous users by only allowing ``n`` votes per 24 hour period from each IP number and user agent. Further votes will just silently fail. Registered users may vote ``nn`` times per 24 hour period. If we include a reputation system later, then perhaps the number of thumbs up/down is a function of your reputation.
