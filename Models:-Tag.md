@@ -16,9 +16,9 @@ Tags are assigned by the submitter and can be added/removed by the community as 
 
 ### Examples of *subject area* tags:
 
-* Algorithms
+* Algorithm
 * Automotive
-* Biotech and Pharmaceutical
+* Biotech
 * Chemistry
 * Communications
 * Control Systems
@@ -30,10 +30,12 @@ Tags are assigned by the submitter and can be added/removed by the community as 
 * Graphic User Interface (GUI)
 * Image and Video Processing
 * Modeling
+* Pharmaceutical
 * Physics
+* Probability
 * Publications
 * Simulation
-* Statistics and Probability
+* Statistics
 * Visualization
 
 ## Code possibilities
