@@ -2,7 +2,7 @@ Right now this is unordered list of links to other wiki pages. I'm sure this wil
 
 * [[Inspiration]]
 * [[Submission types]]
-* Django models:
+* Django models (***these are all out of date now***):
 
     * User details: [[Models: Person]] for registered site users
     * Code/link submissions: [[Models: Submission]] for each submission to the site
