@@ -1,3 +1,11 @@
+
+***
+
+**Please note: all these pages are out of date.**
+
+***
+
+
 Right now this is unordered list of links to other wiki pages. I'm sure this will get more structure soon.
 
 * [[Inspiration]]
