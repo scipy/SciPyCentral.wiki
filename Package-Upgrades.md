@@ -1,0 +1,1 @@
+1. https://github.com/notanumber/xapian-haystack/issues/93 can't upgrade django-haystack!!
