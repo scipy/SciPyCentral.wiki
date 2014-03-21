@@ -1,5 +1,7 @@
 ### If you are interested in contributing to SciPy Central and looking for ideas, this page might help you
 
+* Issue tracker is an interesting place to search for few ideas we tagged. Also, few ideas are listed below
+
 * **Custom Search**: Improving existing search engine, add custom search features to it
 * **Spam filtering**: Developing smart and efficient spam filtering methods for comment system
 * **Notifications**: Creating notifications (new comments), allow people to follow tags or comments
