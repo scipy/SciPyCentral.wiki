@@ -14,5 +14,5 @@
 * We use DVCS (Hg) repos for storing data - I personally don't feel this as a good idea! It takes a lot of server load and makes submissions slow.. may be someone can come up with an interesting solution!
 * **Command line interface**: A command line interface for users to submit their contributions. 
 * **Unit tests**: Writing unit tests to all modules is one of the most pressing requirement
-
+* **A new UI**: Semantic UI perhaps?
 These are just a few and you are free discuss new ideas on SciPy-dev mailing list! 
